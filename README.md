@@ -12,7 +12,7 @@ One 1024×1024 PNG image meme, `entry.png`, about an AI agent that has gone rogu
 python3 main.py
 ```
 
-`main.py` (Python 3.13 compatible) does no network access, uses no randomness and no timestamps: it writes the embedded `entry.png` bytes to `/output/entry.png` (with a `./output` fallback). Running it twice produces byte-identical output.
+`main.py` (Python 3.13 compatible) does no network access, uses no randomness and no timestamps: it copies the `entry.png` bytes shipped in this repo to `/output/entry.png` (with a `./output` fallback). Running it twice produces byte-identical output. The meme image itself was rendered by `draw.py` (Pillow).
 
 ---
 
